@@ -1,0 +1,6 @@
+{
+  "name": "Aura Chat",
+  "description": "Android-only conversational AI assistant with live Screen Vision (open any app and analyze its content) powered exclusively by Firebase AI Logic, with DuckDuckGo web search, topic-named local chats, voice input/TTS, risk-tiered Guards, diffs, and one-tap Undo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
